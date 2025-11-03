@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.profile-card {
+    display: flex;
+    width: 700px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgb(0, 0, 0,1);
+    overflow: hidden;
+}
+
+.profile-image {
+    width: 200px;
+    height: 150px;
+    padding: 20px;
+    object-fit: cover;
+    justify-content: flex-start;
+    border-radius: 1000px;
+}
+
+.profile-content {
+    padding: 20px;
+}
+
+@media screen and (max-width:600px) {
+    .profile-card {
+        flex-direction: column;
+        width: 90%;
+    }
+
+    .profile-imageprofile-image {
+        width: 100%;
+        height: auto;
+    }
+
+    .profile-content{
+        text-align: center;
+    }
+    
+}

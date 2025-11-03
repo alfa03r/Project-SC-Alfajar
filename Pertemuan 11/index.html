@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <title>Form Bootstrap</title>
+</head>
+<body>
+    
+
+    <div class="container mt-5">
+        <form action="">
+        <div class="mb-3">
+            <label for="inputEmail" class="form-label">Email Address</label>
+            <input type="email" name="inputEmail" id="inputEmail" class="form-control" required>
+        </div>
+        <div class="mb-3">
+            <label for="password" class="form-label">Password</label>
+            <div class="input-group">
+                <input type="password" name="password" id="password" class="form-control" required>
+                <button class="btn btn-outline-secondary" type="button" id="togglePassword">
+                    <i class="bi bi-eye-slash"></i>
+                </button>
+            </div>
+        </div>
+        <div class="mb-3">
+            <label for="inputTextarea" class="form-label">Alamat</label>
+            <textarea class="form-control" name="inputTextarea" id="inputTextarea" rows="10" required></textarea>
+        </div>
+        <div class="mb-3">
+            <label for="inputSelect" class="form-label">Kategori</label>
+            <select name="inputSelect" id="inputSelect" class="form-select" required>
+                <option selected>Silahkan pilih kategori</option>
+                <option style="color: blue;" value="mahasiswa">Mahasiswa</option>
+                <option value="dosen">Dosen</option>
+                <option value="staff">Staff</option>
+            </select>
+        </div>
+        <div class="mb-3">
+            <label for="" class="form-label">Checkbox</label>
+            <div class="form-check">
+                <input type="checkbox" class="form-check-input" id="checkboxDefault" required>
+                <label for="checkboxDefault" class="form-check-label">Default Checkbox</label>x 
+            </div>
+            <div class="form-check">
+                <input type="checkbox" class="form-check-input" id="checkboxChecked" checked required>
+                <label for="checkboxChecked" class="form-check-label">Checked Checkbox</label>
+            </div>
+        </div>
+        <div class="mb-3">
+            <label for="" class="form-label">Prodi</label>
+            <div class="form-check">
+                <input type="radio" class="form-check-input" id="radioDefault" name="inputRadio" checked required>
+                <label for="radioDefault" class="form-check-label text-warning">Teknik Informatika</label>
+            </div>
+            <div class="form-check">
+                <input type="radio" class="form-check-input" id="radioChecked" name="inputRadio" >
+                <label for="radioChecked" class="form-check-label text-primary">Sistem Informasi</label>
+            </div>
+            <div class="form-check">
+                <input type="radio" class="form-check-input" id="radioChecked" name="inputRadio" >
+                <label for="radioChecked" class="form-check-label text-success">Bisnis Digital</label>
+            </div>
+        </div>
+        <div class="mb-3">
+            <button type="submit" class="btn btn-primary btn-lg">Masuk</button>
+        </div>
+        </form>
+    </div>
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+
+    <script>
+    const togglePassword = document.querySelector('#togglePassword');
+    const password = document.querySelector('#password');
+
+    togglePassword.addEventListener('click', function (e) {
+        // Toggle tipe input dari password ke text atau sebaliknya
+        const type = password.getAttribute('type') === 'password' ? 'text' : 'password';
+        password.setAttribute('type', type);
+        
+        // Ganti ikon mata
+        const icon = this.querySelector('i');
+        if (type === 'password') {
+            icon.classList.remove('bi-eye');
+            icon.classList.add('bi-eye-slash');
+        } else {
+            icon.classList.remove('bi-eye-slash');
+            icon.classList.add('bi-eye');
+        }
+    });
+    </script>
+</body>
+</html>

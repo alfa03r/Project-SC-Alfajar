@@ -1,0 +1,113 @@
+.body{
+    display: flex;
+
+}
+
+.container {
+    display: flex;
+    justify-content: flex-start;
+    border: 2px solid red;
+}
+
+.container2 {
+    display: flex;
+    justify-content: flex-end;
+    border: 2px solid orange;
+}
+
+.container3 {
+    display: flex;
+    justify-content: center;
+    border: 2px solid yellow;
+}
+
+.container4 {
+    display: flex;
+    justify-content: space-between;
+    border: 2px solid green;
+}
+
+.container5 {
+    display: flex;
+    justify-content: space-around;
+    border: 2px solid lightblue;
+}
+
+.container6 {
+    display: flex;
+    justify-content: space-evenly;
+    border: 2px solid blue;
+}
+
+.container7 {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: stretch;
+    border: 2px solid blue;
+    height: 100px;
+}
+.container8 {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border: 2px solid blue;
+    height: 100px;
+}
+.container9 {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border: 2px solid blue;
+    height: 100px;
+}
+.container10 {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 30px;
+    border: 2px solid blue;
+    height: 300px;
+}
+
+
+.container11 {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 30px;
+    border: 2px solid blue;
+    height: 300px;
+}
+
+
+.item {
+    padding: 30px 5px 2px 0px;
+    background-color: aquamarine;
+}
+
+.container7 .item7 {
+    padding: 80px 5px 2px 0px;
+    background-color: aquamarine;
+}
+
+.container12{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 12px;
+    height: 150px;
+    border: 2px solid #ccc;
+}
+
+.container12 div {
+    height: 80px;
+    width: 80px;
+    background-color: dodgerblue;
+    color: white;
+    text-align: center;
+    line-height: 80px;
+}
